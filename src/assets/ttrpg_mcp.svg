@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Grimoire" width="128" height="128">
+  <defs>
+    <clipPath id="tile"><rect width="512" height="512" rx="112"/></clipPath>
+    <radialGradient id="bg" cx="50%" cy="32%" r="80%"><stop offset="0" stop-color="#33281b"/><stop offset="1" stop-color="#0f0c08"/></radialGradient>
+    <radialGradient id="glow" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#f6c965" stop-opacity=".46"/><stop offset="1" stop-color="#f6c965" stop-opacity="0"/></radialGradient>
+    <radialGradient id="spill" cx="50%" cy="50%" r="50%"><stop offset="0" stop-color="#ffe9a8" stop-opacity=".55"/><stop offset="1" stop-color="#ffe9a8" stop-opacity="0"/></radialGradient>
+    <linearGradient id="pgL" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fdf4dc"/><stop offset="1" stop-color="#e4cc97"/></linearGradient>
+    <linearGradient id="pgR" x1="1" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f4e5be"/><stop offset="1" stop-color="#cbad6e"/></linearGradient>
+    <linearGradient id="cov" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e9b043"/><stop offset="1" stop-color="#8a5710"/></linearGradient>
+    <linearGradient id="rib" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#b7abff"/><stop offset=".6" stop-color="#8572f0"/><stop offset="1" stop-color="#5b48d0"/></linearGradient>
+  </defs>
+  <g clip-path="url(#tile)">
+  <rect width="512" height="512" fill="url(#bg)"/>
+  <g transform="translate(0 -10)">
+    <circle cx="256" cy="136" r="205" fill="url(#glow)"/>
+    <path d="M256 478C206 446 128 438 36 458V262C128 240 206 250 256 282C306 250 384 240 476 262V458C384 438 306 446 256 478Z" fill="url(#cov)"/>
+    <path d="M256 462V300C210 272 136 264 54 282V438C136 420 210 430 256 462ZM256 462V300C302 272 376 264 458 282V438C376 420 302 430 256 462Z" fill="#b3945a"/>
+    <path d="M256 455V293C210 265 136 257 54 275V431C136 413 210 423 256 455ZM256 455V293C302 265 376 257 458 275V431C376 413 302 423 256 455Z" fill="#dcc48f"/>
+    <path d="M286 430L318 430L321 468L326 505L308 493L292 509L289 468Z" fill="#1a1205" opacity=".3"/>
+    <path d="M281 426L313 426L316 466L321 502L303 490L287 506L284 466Z" fill="url(#rib)"/>
+    <path d="M256 448V286C210 258 136 250 54 268V424C136 406 210 416 256 448Z" fill="url(#pgL)"/>
+    <path d="M256 448V286C302 258 376 250 458 268V424C376 406 302 416 256 448Z" fill="url(#pgR)"/>
+    <path d="M256 286V448" stroke="#7a5416" stroke-width="9" opacity=".6"/>
+    <g stroke="#4a2f06" stroke-width="4.5" stroke-linejoin="round" transform="translate(256 128) scale(1.2) translate(-256 -128)">
+      <polygon points="256,44 183.3,86 256,79" fill="#f0bf58"/>
+      <polygon points="256,44 328.7,86 256,79" fill="#f8d27a"/>
+      <polygon points="183.3,86 213.6,152.5 256,79" fill="#dca040"/>
+      <polygon points="328.7,86 298.4,152.5 256,79" fill="#e9b24c"/>
+      <polygon points="183.3,86 183.3,170 213.6,152.5" fill="#b97a1e"/>
+      <polygon points="328.7,86 328.7,170 298.4,152.5" fill="#cc8e2c"/>
+      <polygon points="183.3,170 256,212 213.6,152.5" fill="#94600f"/>
+      <polygon points="328.7,170 256,212 298.4,152.5" fill="#a66d17"/>
+      <polygon points="213.6,152.5 298.4,152.5 256,212" fill="#c58a2a"/>
+      <polygon points="256,79 213.6,152.5 298.4,152.5" fill="#fde9a9"/>
+    </g>
+  </g>
+  </g>
+</svg>

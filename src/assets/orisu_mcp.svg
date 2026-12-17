@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="128" height="128">
+  <!-- Brand-gold rounded tile -->
+  <rect width="32" height="32" rx="8" fill="#C4823A"/>
+  <!-- Origami tessellation, cream, faceted folds (source 10-90 mapped into padded tile) -->
+  <g transform="translate(3.5 3.5) scale(0.25)" fill="#FBF4E7">
+    <polygon points="30,10 70,10 60,30" opacity="0.64"/>
+    <polygon points="30,10 60,30 40,30" opacity="0.73"/>
+    <polygon points="70,10 90,30 70,40" opacity="0.91"/>
+    <polygon points="70,10 70,40 60,30" opacity="0.82"/>
+    <polygon points="90,30 90,70 70,60" opacity="1"/>
+    <polygon points="90,30 70,60 70,40" opacity="0.87"/>
+    <polygon points="90,70 70,90 60,70" opacity="0.96"/>
+    <polygon points="90,70 60,70 70,60" opacity="0.91"/>
+    <polygon points="70,90 30,90 40,70" opacity="0.78"/>
+    <polygon points="70,90 40,70 60,70" opacity="0.69"/>
+    <polygon points="30,90 10,70 30,60" opacity="0.64"/>
+    <polygon points="30,90 30,60 40,70" opacity="0.73"/>
+    <polygon points="10,70 10,30 30,40" opacity="0.60"/>
+    <polygon points="10,70 30,40 30,60" opacity="0.64"/>
+    <polygon points="10,30 30,10 40,30" opacity="0.69"/>
+    <polygon points="10,30 40,30 30,40" opacity="0.78"/>
+  </g>
+</svg>

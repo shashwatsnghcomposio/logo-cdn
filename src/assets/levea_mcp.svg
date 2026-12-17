@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="128" height="128">
+  <title id="title">Levea</title>
+  <desc id="desc">Two identical curved forms arranged with exact 180 degree rotational symmetry around a central edit point.</desc>
+  <defs>
+    <linearGradient id="electric-blue" x1="0" y1="1" x2="1" y2="0">
+      <stop offset="0" stop-color="#075BFF"/>
+      <stop offset="0.58" stop-color="#008CFF"/>
+      <stop offset="1" stop-color="#B9E9FF"/>
+    </linearGradient>
+    <linearGradient id="edge-light" x1="0" y1="1" x2="1" y2="0">
+      <stop offset="0" stop-color="#3A8BFF"/>
+      <stop offset="0.7" stop-color="#79DFFF"/>
+      <stop offset="1" stop-color="#FFFFFF"/>
+    </linearGradient>
+    <filter id="soft-glow" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="4" result="blur"/>
+      <feFlood flood-color="#087CFF" flood-opacity="0.48" result="color"/>
+      <feComposite in="color" in2="blur" operator="in" result="glow"/>
+      <feMerge>
+        <feMergeNode in="glow"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+    <path id="splice" d="M 24 120 C 65 117 101 84 120 24 L 120 110 Q 120 120 110 120 Z"/>
+  </defs>
+  <g filter="url(#soft-glow)">
+    <g>
+      <use href="#splice" fill="url(#electric-blue)"/>
+      <use href="#splice" fill="none" stroke="url(#edge-light)" stroke-width="1.5" stroke-linejoin="round"/>
+    </g>
+    <g transform="rotate(180 128 128)">
+      <use href="#splice" fill="url(#electric-blue)"/>
+      <use href="#splice" fill="none" stroke="url(#edge-light)" stroke-width="1.5" stroke-linejoin="round"/>
+    </g>
+  </g>
+</svg>

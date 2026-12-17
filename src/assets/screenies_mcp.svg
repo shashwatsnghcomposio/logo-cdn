@@ -1,0 +1,6 @@
+<svg width="128" height="128" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" role="img" aria-labelledby="title desc">
+  <title id="title">Screenies Crop Shift mark</title>
+  <desc id="desc">An abstract S formed by two opposing cropped frames in violet and acid lime.</desc>
+  <path fill="#6A3DF2" d="M32 24h168v56h-96c-17.673 0-32 14.327-32 32 0 8.252 3.126 15.774 8.26 21.449H40.804C35.176 123.442 32 111.89 32 99.614V24Z"/>
+  <path fill="#D8FF55" d="M224 232H56v-56h96c17.673 0 32-14.327 32-32 0-8.252-3.126-15.774-8.26-21.449h39.456C220.824 132.558 224 144.11 224 156.386V232Z"/>
+</svg>

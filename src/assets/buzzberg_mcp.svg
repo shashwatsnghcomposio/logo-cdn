@@ -1,0 +1,34 @@
+<svg viewBox="0 0 512 512" fill="none" xmlns="http://www.w3.org/2000/svg" width="128" height="128">
+<g clip-path="url(#favicon-rounded)">
+<g id="Fav icon" filter="url(#filter0_ii_0_4)">
+<rect width="512" height="512" fill="#EFA439"/>
+<g id="Vector">
+<path d="M256.498 129.852L335.665 179.566V249.166L256.498 298.879L177.332 249.166V179.566L256.498 129.852Z" fill="white"/>
+<path d="M303.506 328.694H209.496C202.664 328.694 197.126 334.258 197.126 341.122C197.126 347.986 202.664 353.551 209.496 353.551H303.506C310.338 353.551 315.876 347.986 315.876 341.122C315.876 334.258 310.338 328.694 303.506 328.694Z" fill="white"/>
+<path d="M288.663 378.412H224.34C217.508 378.412 211.97 383.976 211.97 390.84C211.97 397.704 217.508 403.269 224.34 403.269H288.663C295.495 403.269 301.033 397.704 301.033 390.84C301.033 383.976 295.495 378.412 288.663 378.412Z" fill="white"/>
+<path d="M273.82 428.143H239.184C232.353 428.143 226.814 433.707 226.814 440.572C226.814 447.436 232.353 453 239.184 453H273.82C280.652 453 286.19 447.436 286.19 440.572C286.19 433.707 280.652 428.143 273.82 428.143Z" fill="white"/>
+<path d="M130.677 66.4958C144.125 56.6085 163.146 57.0561 180.309 64.6007C202.156 74.2041 223.342 95.7983 233.855 127.487C235.15 131.393 233.049 135.614 229.163 136.917C225.274 138.219 221.07 136.109 219.774 132.202C210.495 104.236 192.095 86.0597 174.359 78.2635C161.152 72.458 149.504 72.6585 141.427 77.3313C141.611 78.2357 141.711 79.1728 141.711 80.1317C141.71 87.8186 135.506 94.0483 127.855 94.0488C120.204 94.0488 114.001 87.8189 114 80.1317C114 72.4439 120.204 66.2108 127.855 66.2108C128.822 66.2108 129.766 66.3065 130.677 66.4958Z" fill="white"/>
+<path d="M332.695 64.6024C349.858 57.0577 368.879 56.6097 382.327 66.4975C383.237 66.3087 384.179 66.2086 385.145 66.2086C392.796 66.2088 399 72.4422 399 80.1296C399 87.8172 392.796 94.0503 385.145 94.0505C377.493 94.0505 371.289 87.8173 371.289 80.1296C371.29 79.1691 371.385 78.231 371.569 77.3254C363.491 72.6585 351.846 72.4622 338.645 78.2652C320.909 86.0619 302.512 104.238 293.234 132.204C291.937 136.111 287.733 138.221 283.845 136.919C279.957 135.616 277.854 131.396 279.149 127.489C289.662 95.8004 310.848 74.2064 332.695 64.6024Z" fill="white"/>
+</g>
+</g>
+</g>
+<defs>
+<clipPath id="favicon-rounded"><rect width="512" height="512" rx="82"/></clipPath>
+<filter id="filter0_ii_0_4" x="0" y="0" width="512" height="512" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+<feOffset/>
+<feGaussianBlur stdDeviation="52"/>
+<feComposite in2="hardAlpha" operator="arithmetic" k2="-1" k3="1"/>
+<feColorMatrix type="matrix" values="0 0 0 0 1 0 0 0 0 0.891 0 0 0 0 0.711013 0 0 0 1 0"/>
+<feBlend mode="normal" in2="shape" result="effect1_innerShadow_0_4"/>
+<feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+<feOffset/>
+<feGaussianBlur stdDeviation="15"/>
+<feComposite in2="hardAlpha" operator="arithmetic" k2="-1" k3="1"/>
+<feColorMatrix type="matrix" values="0 0 0 0 1 0 0 0 0 0.78 0 0 0 0 0.383939 0 0 0 1 0"/>
+<feBlend mode="normal" in2="effect1_innerShadow_0_4" result="effect2_innerShadow_0_4"/>
+</filter>
+</defs>
+</svg>
